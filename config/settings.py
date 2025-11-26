@@ -5,7 +5,7 @@ import dj_database_url
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 SECRET_KEY = os.environ.get('SECRET_KEY', 'dev-secret')
-DEBUG = os.environ.get('DEBUG', '').lower() == 'true'
+DEBUG = os.environ.get('DEBUG', 'true').lower() == 'true'  # Default True for local dev
 ALLOWED_HOSTS = ['*']
 
 INSTALLED_APPS = [
